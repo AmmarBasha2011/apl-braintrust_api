@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة braintrust_api للغة APL
 
 مكتبة braintrust_api للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `braintrust_api`.
